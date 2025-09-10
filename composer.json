@@ -1,0 +1,5 @@
+{
+    "require": {
+        "katorymnd/pesapal-php-sdk": "^1.2"
+    }
+}

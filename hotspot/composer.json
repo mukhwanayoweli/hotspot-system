@@ -1,0 +1,7 @@
+{
+    "name": "hotspot_system/hotspot",
+    "description": "Hotspot System Project",
+    "require": {
+        "php": "^8.0"
+    }
+}
